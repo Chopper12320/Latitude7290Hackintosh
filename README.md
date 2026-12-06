@@ -4,19 +4,19 @@ Hackintosh EFI working for the Dell Latitude 7290.
 This is a working EFI for macOS Sequoia 15.8 for the Dell Latitude 7290. Please ensure that you have a bootable installer first, and the EFI folder here should replace that. This is untested on all other versions than sequoia 15.8.
 
 **Hardware this works with:**
-CPU: Quad-Core Intel Core i7 vPro
-GPU: Intel UHD Graphics 620
-Display: The NON-TOUCH Latitude 12.5 inch display (1366x768)
-Ram: 8GB DDR4 2666Mhz
-Battery: DELL DM3WC64
-Wireless: Stock Intel Wireless Card
-Stock Trackpad Works.
+- CPU: Quad-Core Intel Core i7 vPro
+- GPU: Intel UHD Graphics 620
+- Display: The NON-TOUCH Latitude 12.5 inch display (1366x768)
+- Ram: 8GB DDR4 2666Mhz
+- Battery: DELL DM3WC64
+- Wireless: Stock Intel Wireless Card
+- Stock Trackpad Works.
 
 
 **What is confirmed NOT Working:**
--Airdrop (this will never work phone to latitude, but I have used it laptop to phone)
--Screen Mirroring for iPhone
--Handoff
+- Airdrop (this will never work phone to latitude, but I have used it laptop to phone)
+- Screen Mirroring for iPhone
+- Handoff
 
 **What YOU will need to do to make this work:**
 You will need to download GenSMBios for your operating system, and run it.
